@@ -34,12 +34,6 @@ class Somix:
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aka-somix&bg_color=3e2c60&color=ffffff&line=85409D&point=EEA727&area=true&area_color=85409D&title_color=EEA727&hide_border=false&border_color=85409D" width="100%"/>
-</div>
-
-<br/>
-
-<div align="center">
   <img height="180em" src="https://streak-stats.demolab.com?user=aka-somix&background=3e2c60&fire=EEA727&currStreakLabel=EEA727&ring=85409D&sideLabels=ffffff&sideNums=ffffff&currStreakNum=EEA727&border=85409D&border_radius=10"/>
 </div>
 
